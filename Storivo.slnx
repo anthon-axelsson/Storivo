@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Storivo.Api/Storivo.Api.csproj" />
+    <Project Path="src/Storivo.Core/Storivo.Core.csproj" />
+    <Project Path="src/Storivo.Infrastructure/Storivo.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Storivo.Tests/Storivo.Tests.csproj" />
+  </Folder>
+</Solution>

@@ -1,0 +1,4 @@
+@baseUrl = http://localhost:5229
+
+### Test PostgreSQL connection
+GET {(baseUrl)}/api/health/database
